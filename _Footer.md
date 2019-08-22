@@ -1,2 +1,1 @@
-# By 
-#   Connor Larson 
+## By Connor Larson 
