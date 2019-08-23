@@ -13,19 +13,20 @@ Use the given dataset, Load it in hadoop hdfs
 ![image](https://user-images.githubusercontent.com/27305718/63532468-5fbd6480-c4d0-11e9-95b3-57b21d0de6ca.png)
 
 ## Output:
-![image](https://user-images.githubusercontent.com/27305718/63532494-6d72ea00-c4d0-11e9-9ef1-5481103a4ba7.png)
 
 # Question 2 
 Using the second file, append it to the first file
 ## Input:  
+![image](https://user-images.githubusercontent.com/27305718/63532494-6d72ea00-c4d0-11e9-9ef1-5481103a4ba7.png)
 
 ## Output:
 
 # Question 3 
 Visualize file with Hue
 ## Input:  
-
+Open HUE from Cloudera Web page
 ## Output:
+![image](https://user-images.githubusercontent.com/27305718/63532534-811e5080-c4d0-11e9-8180-0750cb936494.png)
 
 # Question 4 
 View the first and last lines(approximately 5) of merged dataset using appropriate hdfs commands
