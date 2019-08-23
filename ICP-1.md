@@ -1,23 +1,49 @@
 # This is my Wiki for ICP 1
 # Topic: 
-##
-# Task
-## 
-# Configurations 
-## 
+## Installation/Cloudera / Hue
+# Task:
+## To get Cloudera installed and configured in such a way that we would be able to put data into hadoop and then visualize it with Hue and output some of the lines using HDFS. 
+# Configurations:
+## Only needed basic configurations in that Cloudera had enough memory and CPU cores to start and run successfully. 
 # Features: 
-## 
+## HUE, HDFS, Hadoop, Cloudera manager. 
 # Question 1 
+Use the given dataset, Load it in hadoop hdfs
 ## Input:  
 
 ## Output:
 
+# Question 2 
+Using the second file, append it to the first file
+## Input:  
+
+## Output:
+
+# Question 3 
+Visualize file with Hue
+## Input:  
+
+## Output:
+
+# Question 4 
+View the first and last lines(approximately 5) of merged dataset using appropriate hdfs commands
+## Input:  
+
+## Output:
+
+# Question 5 
+Create a new text file and load it into hdfs and try to append all three datasets.
+## Input:  
+
+## Output:
+
+
 ## Limitations: 
-
+NONE that I was aware of 
 ## References:
-
+NONE
 ## Contributions: 
-Worked With and Nathanael Goertzen
+Worked With and Nathanael Goertzen. In general, we worked on each part separately then got together and checked to see if we were doing the commands the same way and getting the same result. We then went over everything we needed to successfully submit the assignment and made sure we had everything together. 
 
 #Video: 
-##
+## https://www.youtube.com/watch?v=UDb22fQDzDs&feature=youtu.be
