@@ -41,9 +41,9 @@ Create a new text file and load it into hdfs and try to append all three dataset
 ## Input:  
 `VIM thirdDataSet.txt `
 ![image](https://user-images.githubusercontent.com/27305718/63532569-95fae400-c4d0-11e9-9a7e-5887cb80d543.png)
-## Output:
 ![image](https://user-images.githubusercontent.com/27305718/63532604-a612c380-c4d0-11e9-8f62-74d71721ac2e.png)
-
+![image](https://user-images.githubusercontent.com/27305718/63532588-9eebb580-c4d0-11e9-92b2-d54ed87f0a05.png)
+## Output:
 ![image](https://user-images.githubusercontent.com/27305718/63532623-ad39d180-c4d0-11e9-8b49-a9b67e28e151.png)
 
 ## Limitations: 
