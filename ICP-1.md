@@ -10,8 +10,10 @@
 # Question 1 
 Use the given dataset, Load it in hadoop hdfs
 ## Input:  
+![image](https://user-images.githubusercontent.com/27305718/63532468-5fbd6480-c4d0-11e9-95b3-57b21d0de6ca.png)
 
 ## Output:
+![image](https://user-images.githubusercontent.com/27305718/63532494-6d72ea00-c4d0-11e9-9ef1-5481103a4ba7.png)
 
 # Question 2 
 Using the second file, append it to the first file
@@ -45,5 +47,5 @@ NONE
 ## Contributions: 
 Worked With and Nathanael Goertzen. In general, we worked on each part separately then got together and checked to see if we were doing the commands the same way and getting the same result. We then went over everything we needed to successfully submit the assignment and made sure we had everything together. 
 
-#Video: 
+# Video: 
 ## https://www.youtube.com/watch?v=UDb22fQDzDs&feature=youtu.be
