@@ -32,10 +32,9 @@ Open HUE from Cloudera Web page
 # Question 4 
 View the first and last lines(approximately 5) of merged dataset using appropriate hdfs commands
 ## Input:  
-![image](https://user-images.githubusercontent.com/27305718/63532515-7794e880-c4d0-11e9-9864-b2b347f21fce.png)
-
-![image](https://user-images.githubusercontent.com/27305718/63532534-811e5080-c4d0-11e9-8180-0750cb936494.png)
+`hdfs dfs -cat <file path> | (head or tail) -n 5`
 ## Output:
+![image](https://user-images.githubusercontent.com/27305718/63532515-7794e880-c4d0-11e9-9864-b2b347f21fce.png)
 
 # Question 5 
 Create a new text file and load it into hdfs and try to append all three datasets.
@@ -43,7 +42,9 @@ Create a new text file and load it into hdfs and try to append all three dataset
 `VIM thirdDataSet.txt `
 ![image](https://user-images.githubusercontent.com/27305718/63532569-95fae400-c4d0-11e9-9a7e-5887cb80d543.png)
 ## Output:
+![image](https://user-images.githubusercontent.com/27305718/63532604-a612c380-c4d0-11e9-8f62-74d71721ac2e.png)
 
+![image](https://user-images.githubusercontent.com/27305718/63532623-ad39d180-c4d0-11e9-8b49-a9b67e28e151.png)
 
 ## Limitations: 
 NONE that I was aware of 
