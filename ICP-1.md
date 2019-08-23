@@ -14,8 +14,7 @@ Use the given dataset, Load it in hadoop hdfs
 
 ## Output:
 ![image](https://user-images.githubusercontent.com/27305718/63532814-233e3880-c4d1-11e9-8690-bc45f48a6435.png)
-  
-![image](https://user-images.githubusercontent.com/27305718/63532569-95fae400-c4d0-11e9-9a7e-5887cb80d543.png)
+
 # Question 2 
 Using the second file, append it to the first file
 ## Input:  
@@ -39,7 +38,8 @@ View the first and last lines(approximately 5) of merged dataset using appropria
 # Question 5 
 Create a new text file and load it into hdfs and try to append all three datasets.
 ## Input:  
-
+`VIM thirdDataSet.txt `
+![image](https://user-images.githubusercontent.com/27305718/63532569-95fae400-c4d0-11e9-9a7e-5887cb80d543.png)
 ## Output:
 
 
