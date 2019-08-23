@@ -21,6 +21,7 @@ Using the second file, append it to the first file
 ![image](https://user-images.githubusercontent.com/27305718/63532494-6d72ea00-c4d0-11e9-9ef1-5481103a4ba7.png)
 
 ## Output:
+Originally the file had 1369 pages but now it has more than that showing that the appending did work. Also the File size went up from 5.3 to 5.4mb 
 ![image](https://user-images.githubusercontent.com/27305718/63621234-0aa94d80-c5b9-11e9-99a4-0c9dbfa41c50.png)
 
 # Question 3 
