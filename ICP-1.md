@@ -13,7 +13,9 @@ Use the given dataset, Load it in hadoop hdfs
 ![image](https://user-images.githubusercontent.com/27305718/63532468-5fbd6480-c4d0-11e9-95b3-57b21d0de6ca.png)
 
 ## Output:
-
+![image](https://user-images.githubusercontent.com/27305718/63532814-233e3880-c4d1-11e9-8690-bc45f48a6435.png)
+  
+![image](https://user-images.githubusercontent.com/27305718/63532569-95fae400-c4d0-11e9-9a7e-5887cb80d543.png)
 # Question 2 
 Using the second file, append it to the first file
 ## Input:  
