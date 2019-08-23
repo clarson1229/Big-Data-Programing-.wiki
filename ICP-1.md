@@ -32,7 +32,9 @@ Open HUE from Cloudera Web page
 # Question 4 
 View the first and last lines(approximately 5) of merged dataset using appropriate hdfs commands
 ## Input:  
+![image](https://user-images.githubusercontent.com/27305718/63532515-7794e880-c4d0-11e9-9864-b2b347f21fce.png)
 
+![image](https://user-images.githubusercontent.com/27305718/63532534-811e5080-c4d0-11e9-8180-0750cb936494.png)
 ## Output:
 
 # Question 5 
