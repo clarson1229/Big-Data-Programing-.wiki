@@ -26,7 +26,7 @@ I then compiled the wordcount class and created a .jar file. I used that .jar to
 ![image](https://user-images.githubusercontent.com/27305718/63732186-a1d00880-c838-11e9-9555-50e77392e17a.png)
 
 # Limitations: 
-NONE that I was aware of. 
+Limited knowledge oh java 
 # References:
 https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Hadoop-with-Cloudera-VM-(the-Word-Count-Example) 
 # Contributions: 
