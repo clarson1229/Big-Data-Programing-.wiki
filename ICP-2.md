@@ -32,6 +32,3 @@ https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Hadoop-with-Clouder
 # Contributions: 
 Worked With Micheal Homer and Nathanael Goertzen 
 
-
-#Video: 
-#
