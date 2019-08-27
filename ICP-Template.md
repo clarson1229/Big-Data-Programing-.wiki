@@ -1,23 +1,23 @@
 # This is my Wiki for ICP ~number~
 # Topic: 
-##
+
 # Task
-## 
+
 # Configurations 
-## 
+
 # Features: 
-## 
+
 # Question 1 
-## Input:  
+# Input:  
 
-## Output:
+# Output:
 
-## Limitations: 
+# Limitations: 
 
-## References:
+# References:
 
-## Contributions: 
-Worked With and Nathanael Goertzen
+# Contributions: 
+Worked With Micheal Homer and Nathanael Goertzen 
 
 #Video: 
-##
+#
