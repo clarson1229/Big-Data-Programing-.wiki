@@ -20,6 +20,7 @@ Then I built my java file using these commands
 And finally I ran the following command to execute the job 
 
 ` hadoop jar wordcount.jar WordCount /user/cloudera/ICP3/input /user/cloudera/ICP3/output `
+
 After it executed I was left with the following output below. 
 
 # Output:
@@ -28,7 +29,7 @@ After it executed I was left with the following output below.
 # Limitations: 
 None that I am aware of. 
 # References:
-- http://www.mathcs.emory.edu/~cheung /Courses/554/Syllabus/9-parallel/matrix-mult.html
+- http://www.mathcs.emory.edu/~cheung/Courses/554/Syllabus/9-parallel/matrix-mult.html
 - https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
 - https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Hadoop-with-Cloudera-VM-(the-Word-Count-Example)
 
