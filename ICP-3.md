@@ -13,7 +13,8 @@ Hadoop MapReduce and HDFS
 <img width="421" alt="Screen Shot 2019-09-09 at 9 16 10 PM" src="https://user-images.githubusercontent.com/27305718/64579646-36faf300-d349-11e9-8270-0b44e00ec5a0.png">
 
 # Output:
-<img width="459" alt="Screen Shot 2019-09-09 at 8 35 44 PM" src="https://user-images.githubusercontent.com/27305718/64579644-36625c80-d349-11e9-9c32-8a17fc82eb37.png">
+<img width="459" alt="Screen Shot 2019-09-09 at 8 35 44 PM" src="https://user-images.githubusercontent.com/27305718/64579644-36625c80-d349-11e9-9c32-8a17fc82eb37.png"> 
+
 # Limitations: 
 None that I am aware of. 
 # References:
