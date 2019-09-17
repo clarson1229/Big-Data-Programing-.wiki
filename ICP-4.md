@@ -9,13 +9,16 @@ None other than the normal Cloudera setup
 HIVE 
 # Question 1 
 Create Hive Tables and Perform Queries for Use Case based on Petrol Data. 
-## Input:  
+## Creating the table:  
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.17.26%20PM.png)
-## Output:
+## Loading the data:
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.17.14%20PM.png)
-
+## In real life what is the total amount  of petrol in volume  sold by every distributor?
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.18.59%20PM.png)
+Input and output are in the same screen shot. 
+## Which are the top 10 distributors ID’s for selling petrol and also display the amount of petrol sold in volume by them individually?
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.22.20%20PM.png)
+Find real life 10 distributor name who sold petrol in the least amount.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.32.17%20PM.png)
 
 
