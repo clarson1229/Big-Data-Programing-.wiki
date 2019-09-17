@@ -44,6 +44,8 @@ Input and output are in the same Screenshot
 ### Output:
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.46.26%20PM.png)
 ## Find the real life number of gold medals each country won.
+
+## Which country got medals for Shooting, year wise classification?
 ### Input
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.53.05%20PM.png)
 ### Output
