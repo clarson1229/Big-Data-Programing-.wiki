@@ -65,7 +65,7 @@ Create 3 tables called movies, ratings and users. Load the data into tables.
 ### Input: 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.19.59%20PM.png)
 ## Output:
-https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.20.18%20PM.png)
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.20.18%20PM.png)
 ## For Ratings table: List movie ids of all movies with rating equal to 5 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.22.38%20PM.png)
 Input and output are in the same screen shot. The input is the last line and the output is the lines above. The Query returned 13,000 rows so I could not scroll back up to my input. 
