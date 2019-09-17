@@ -39,12 +39,14 @@ Input and output are in the same Screenshot
 Input and output are in the same Screenshot
 
 ## Find the total number of medals each country won display the name along with total medals.
+### Input
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.46.15%20PM.png)
-## Output:
+### Output:
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.46.26%20PM.png)
-
+## Find the real life number of gold medals each country won.
+### Input
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.53.05%20PM.png)
-
+### Output
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.53.15%20PM.png)
 
 # Question 3
