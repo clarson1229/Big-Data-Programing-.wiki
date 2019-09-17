@@ -20,12 +20,12 @@ Input and output are in the same screenshot
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.22.20%20PM.png)
 Input and output are in the same screenshot
 
-## Find real life 10 distributor name who sold petrol in the least amount.
-
+## Find real-life 10 distributor name who sold petrol in the least amount.
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%2010.12.27%20PM.png)
+Input and output are in the same screenshot
 ## List all distributors who have this difference, along with the year and the difference which they have in that year.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.32.17%20PM.png)
 Input and output are in the same screenshot
-
 
 # Question 2 
 Create Hive Tables and Perform Queries for Use Case based on Olympics Data. 
@@ -44,7 +44,10 @@ Input and output are in the same Screenshot
 ### Output:
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.46.26%20PM.png)
 ## Find the real life number of gold medals each country won.
-
+### Input 
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%2010.13.36%20PM.png)
+### Output 
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%2010.13.44%20PM.png)
 ## Which country got medals for Shooting, year wise classification?
 ### Input
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.53.05%20PM.png)
