@@ -54,26 +54,24 @@ Input and output are in the same Screenshot
 # Question 3
 Create Hive Tables and Perform Queries for Use Case based on Movielens 
 Create 3 tables called movies, ratings and users. Load the data into tables.
-## Input
+### Input
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.02.51%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.08.31%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.08.46%20PM.png)
-## Output 
+### Output 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.11.23%20PM.png)
 
-For movies table: List all movies with genre of movie is “Action” and “Drama”
-## Input: 
+## For movies table: List all movies with genre of movie is “Action” and “Drama”
+### Input: 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.19.59%20PM.png)
 ## Output:
-https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.20.18%20PM.png
-For Ratings table: List movie ids of all movies with rating equal to 5
-## Input: 
+https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.20.18%20PM.png)
+## For Ratings table: List movie ids of all movies with rating equal to 5 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.22.38%20PM.png)
-## Output:
-Find top 11 average rated "Action" movies with descending order of rating.
-## Input: 
+Input and output are in the same screen shot. The input is the last line and the output is the lines above. The Query returned 13,000 rows so I could not scroll back up to my input. 
+## Find top 11 average rated "Action" movies with descending order of rating.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%207.44.37%20PM.png)
-
+Input and output are in the same screenshot.
 
 # Limitations: 
 NONE
