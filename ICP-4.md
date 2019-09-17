@@ -9,27 +9,27 @@ None other than the normal Cloudera setup
 HIVE 
 # Question 1 
 Create Hive Tables and Perform Queries for Use Case based on Petrol Data. 
-# Input:  
-# Output:
+## Input:  
+## Output:
 
 # Question 2 
 Create Hive Tables and Perform Queries for Use Case based on Olympics Data. 
-# Input:  
-# Output:
+## Input:  
+## Output:
 
 # Question 3
 Create Hive Tables and Perform Queries for Use Case based on Movielens 
 Create 3 tables called movies, ratings and users. Load the data into tables.
 
 For movies table: List all movies with genre of movie is “Action” and “Drama”
-# Input: 
-# Output:
+## Input: 
+## Output:
 For Ratings table:List movie ids of all movies with rating equal to 5
-# Input: 
-# Output:
+## Input: 
+## Output:
 Find top 11 average rated "Action" movies with descending order of rating.
-# Input: 
-# Output:
+## Input: 
+## Output:
 
 # Limitations: 
 NONE
