@@ -24,7 +24,7 @@ Create 3 tables called movies, ratings and users. Load the data into tables.
 For movies table: List all movies with genre of movie is “Action” and “Drama”
 ## Input: 
 ## Output:
-For Ratings table:List movie ids of all movies with rating equal to 5
+For Ratings table: List movie ids of all movies with rating equal to 5
 ## Input: 
 ## Output:
 Find top 11 average rated "Action" movies with descending order of rating.
