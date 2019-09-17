@@ -10,11 +10,16 @@ HIVE
 # Question 1 
 Create Hive Tables and Perform Queries for Use Case based on Petrol Data. 
 ## Input:  
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.17.26%20PM.png)
 ## Output:
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.17.14%20PM.png)
+
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%206.18.59%20PM.png)
 
 # Question 2 
 Create Hive Tables and Perform Queries for Use Case based on Olympics Data. 
 ## Input:  
+
 ## Output:
 
 # Question 3
