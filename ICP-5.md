@@ -46,18 +46,20 @@ Displaying that the data was there.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.34.37%20PM.png)
   
 # Part 3 
-Next was to create a table in hive using the provided csv files. I chose dividends. And then to load the data into it.
+Next was to create a table in hive using the provided csv files. I chose dividends. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.08.54%20PM.png)
-Displaying the table.
+And then to load the data into it.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.09.09%20PM.png)
-Next was to create the same table in mySql.
+Displaying the table.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.09.21%20PM.png)
-Next was to export the data from hive into the mySQL table.
+Next was to create the same table in mySql.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.13.19%20PM.png)
-Showing the data is there.
+Next was to export the data from hive into the mySQL table.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.15.37%20PM.png)
-
+Showing the data is there.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.15.49%20PM.png)
+# Part 3
+
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.16.38%20PM.png)
  
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.19.40%20PM.png)
