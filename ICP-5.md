@@ -26,26 +26,40 @@ Before executing the command above first I had to create a new table called acad
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%204.13.31%20PM.png)
 Next was to show that the data was exported to that table.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%204.12.36%20PM.png)
-
+# Part 2
+Next was to comment out 3 lines in the file and change the file path to the correct location and then execute the script. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.13.08%20PM.png)
-
+Output from the script 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.13.48%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.15.12%20PM.png)
+Next was to create a table in Hive and then displaying it.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.27.56%20PM.png)
+Next was to load data into it from an existing table in hive and then display it.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.29.22%20PM.png)
+Next was to create a table in mysql called empNew.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.31.40%20PM.png)
+Next was to export the data from hadoop into mysql.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.33.23%20PM.png)
+output from command.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.33.30%20PM.png)
+Displaying that the data was there.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.34.37%20PM.png)
+  
+# Part 3 
+Next was to create a table in hive using the provided csv files. I chose dividends. And then to load the data into it.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.08.54%20PM.png)
+Displaying the table.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.09.09%20PM.png)
+Next was to create the same table in mySql.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.09.21%20PM.png)
+Next was to export the data from hive into the mySQL table.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.13.19%20PM.png)
+Showing the data is there.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.15.37%20PM.png)
+
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.15.49%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.16.38%20PM.png)
-# Part 2  
-# Part 3  
+ 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.19.40%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%2011.47.10%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%2011.53.29%20PM.png)
