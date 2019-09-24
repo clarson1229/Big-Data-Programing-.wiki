@@ -56,14 +56,18 @@ Next was to create the same table in mySql.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.13.19%20PM.png)
 Next was to export the data from hive into the mySQL table.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.15.37%20PM.png)
-Showing the data is there.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.15.49%20PM.png)
-# Part 3
-
+Showing the data is there.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.16.38%20PM.png)
- 
+
+## Query 1
+The first query was to use some sort of Statistics. I choose to do the overall average of the dividend returns. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%206.19.40%20PM.png)
+## Query 2
+The second Query was to use some sort of WordCount. I chose to do a grouping of the average return for each year. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%2011.47.10%20PM.png)
+## Query 3
+The third Query was to Identify a pattern in some way. I choose to return all the dividends that were more than .025 and then order them by DESCing order based on year. This way they could see the dates where you made more than .025%.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%2011.53.29%20PM.png)
 
 # Limitations: 
