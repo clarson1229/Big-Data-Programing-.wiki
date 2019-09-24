@@ -27,8 +27,8 @@ Before executing the command above first I had to create a new table called acad
 Next was to show that the data was exported to that table.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%204.12.36%20PM.png)
 
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.13.08%20PM.png)
 
-![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.13.18%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.13.48%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.15.12%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.27.56%20PM.png)
