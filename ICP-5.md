@@ -9,16 +9,25 @@ Basic Cloudera install
 # Features: 
 Sqoop, Hive, and MySQL. 
 # Part 1 
+The first thing was to create a new Database called DB1. Then to create a new table acad. Next was to load values into that table and display that they were there.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%203.28.02%20PM.png)
+Next was to import that sql table into hive.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%203.32.42%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%203.33.05%20PM.png)
+Next was to list the files in hadoop and see that our table was there.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%203.35.25%20PM.png)
+Next was to import the SQL table into a specific hadoop directory.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%203.44.57%20PM.png)
+Showing that the data was in fact there.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%203.45.27%20PM.png)
+Next Was to Export the data from hadoop into a new mysql table.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%204.12.25%20PM.png)
-![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%204.12.36%20PM.png)
+Before executing the command above first I had to create a new table called acad2. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%204.13.31%20PM.png)
-![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.13.08%20PM.png)
+Next was to show that the data was exported to that table.
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%204.12.36%20PM.png)
+
+
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.13.18%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.13.48%20PM.png)
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-23%20at%205.15.12%20PM.png)
