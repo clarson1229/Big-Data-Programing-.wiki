@@ -1,12 +1,12 @@
 Team ID: 2
 Member 1: Micheal Homer
-Class ID: 
+Class ID: 10
 
 Member 1: Nathanael Goertzen
-Class ID: 
+Class ID: 9
 
 Member 1: Connor Larson
-Class ID: 
+Class ID: 17
 ***
 Source Code: [Here](https://github.com/clarson1229/Big-Data-Programing-/tree/master/Lab%201/Source%20Code%20) 
 Video: LINK 
@@ -14,7 +14,14 @@ Video: LINK
 # Question 1 
 Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop. Show your implementation through MapReduce diagram. 
 ## Approach
+We first created a data set like the given example in the format of Friend 1 -> Friends of Friend 1. We seperated the friends by commas to make mapping easier. The mapper creates sets of pairs of friends as a key and the rest of the frinds from the line as the value. In the mapper we used sets and then only retian the ones that both present in the two sets. 
 ## Workflow 
+### Mapper Class 
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%203.33.47%20PM.png)
+### Reducer Class 
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%203.33.59%20PM.png)
+### Main Class 
+https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%203.34.06%20PM.png
 ## Data Set 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%202.58.20%20PM.png)
 ## Evaluation 
