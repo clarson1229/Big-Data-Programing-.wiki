@@ -122,28 +122,28 @@ Load data local inpath '/home/cloudera/Desktop/super_hero_powers.csv' into table
 SELECT AVG(height), eye_color FROM hero_information GROUP BY eye_color HAVING eye_color = 'green';
 ```
 result:
-![query 1 image](assets/query1.png)
+![query 1 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query1.png)
 
 2. Percent of all super heroes with weapons master, who also have marksmanship
 ```sql
 SELECT COUNT(IF(marksmanship = TRUE, 1, NULL)) / COUNT(*) FROM hero_powers WHERE weapons_master = TRUE;
 ```
 result:
-![query 2 image](assets/query2.png)
+![query 2 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query2.png)
 
 3. Get counts for each hair color
 ```sql
 SELECT COUNT(*), hair_color FROM hero_information GROUP BY hair_color;
 ```
 result:
-![query 3 image](assets/query3.png)
+![query 3 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query3.png)
 
 4. number of heroes who have stealth and energy absorption
 ```sql
 SELECT COUNT(*) FROM hero_powers WHERE stealth = TRUE AND energy_absorption = TRUE;
 ```
 result:
-![query 4 image](assets/query4.png)
+![query 4 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query4.png)
 
 5. Per each gender, how many super heroes have super strength
 ```sql
@@ -153,7 +153,7 @@ JOIN hero_powers pow ON hi.hero_name = pow.hero_name
 GROUP BY gender;
 ```
 result:
-![query 5 image](assets/query5.png)
+![query 5 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query5.png)
 
 6. What percent of good vs bad hero have intelligence as their super power
 ```sql
@@ -163,7 +163,7 @@ JOIN hero_powers pow ON hi.hero_name = pow.hero_name
 GROUP BY alignment;
 ```
 result:
-![query 6 image](assets/query6.png)
+![query 6 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query6.png)
 
 7. What is the average weight of super heroes with flight
 ```sql
@@ -174,7 +174,7 @@ WHERE pow.flight = TRUE;
 ```
 result:
 
-![query 7 image](assets/query7.png)
+![query 7 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query7.png)
 
 8. Name and publisher of all heroes with a lantern power ring
 ```sql
@@ -184,7 +184,7 @@ JOIN hero_powers pow ON hi.hero_name = pow.hero_name
 WHERE lantern_power_ring = TRUE;
 ```
 result:
-![query 8 image](assets/query8.png)
+![query 8 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query8.png)
 
 9. Get all races with animal attributes
 ```sql
@@ -195,7 +195,7 @@ WHERE animal_attributes = TRUE
 GROUP BY race;
 ```
 result:
-![query 9 image](assets/query9.png)
+![query 9 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query9.png)
 
 10. get all hero names and publishers with super strength and good alignment
 ```sql
@@ -205,7 +205,7 @@ JOIN hero_powers pow ON hi.hero_name = pow.hero_name
 WHERE super_strength = TRUE;
 ```
 result
-![query 10 image](assets/query10.png)
+![query 10 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query10.png)
 ## Data Set 
 We used the super hero Data Set. 
 https://www.kaggle.com/claudiodavi/superhero-set/data 
