@@ -58,7 +58,9 @@ The following screenshot is both the query and the returned result.
 ## Data Set 
 https://umkc.app.box.com/s/69u5uxkf8v703cqco7tik453izhfg2gu 
 ## Evaluation 
+Hive offers an easy to use SQL like query platform to do analytics on large data sets. Its implementation of the map-reduce algorithm is what allows it to be so efficient with large data sets. It is also easier to use than writing your own Map Reduce algorithm. Instead, you use the already existing Map Reduce and write intuitive queries on that data.  This saves the user a lot of time to be more productive in writing analytical queries. 
 ## Conclusion 
+Hive makes it easy for the person doing data analytics on large data sets by allowing them to spend more time on their queries instead of writing another Map Reduce Algorithm. It also allows them to query large data sets in an efficient manner. In doing this in a normal SQL database it would take more time, Hive allows it to be done in a timely fashion. 
 ***
 # Question 3 
 Create a Hive Table including Complex Data Types. Then Perform 10 intuitive questions in Dataset. 
