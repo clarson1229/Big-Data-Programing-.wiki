@@ -222,3 +222,5 @@ This platform provides an efficient system to query data to do analytics on very
 This system can handle queries on very large datasets and return results very fast because of it using MapReduce algorithm in its querying. 
 # References 
 http://stevekrenzel.com/finding-friends-with-mapreduce 
+
+# Contributions 
