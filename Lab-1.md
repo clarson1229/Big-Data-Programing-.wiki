@@ -35,7 +35,10 @@ This was our Final output result
 The Data Set we used to test our algorithm. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%202.58.20%20PM.png)
 ## Evaluation 
+Hadoop is an efficient system that can find common facebook friends quickly with a relatively simple algorithm that can be scaled. 
 ## Conclusion 
+Here is our diagram of the MapReduce Algorithm.
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%2011.26.57%20PM.png) 
 ***
 # Question 2 
 Implement MapReduce algorithm to perform analysis on Youtube dataset.
