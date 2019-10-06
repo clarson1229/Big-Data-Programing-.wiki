@@ -41,14 +41,17 @@ Here is our diagram of the MapReduce Algorithm.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%2011.26.57%20PM.png) 
 ***
 # Question 2 
-Implement MapReduce algorithm to perform analysis on Youtube dataset.
-## Approach
+Implement MapReduce algorithm to perform analysis on the Youtube dataset.
+## Approach 
+We choose to use hive to query the data set to get the answers to the 2 problem statements. We chose this because it uses Map Reduce in its querying and provided a way to write queries on the data. First, we created a Hive table and then used the GUI from the Hue web interface to write queries on the data. 
 ## Workflow 
 Problem Statement1: 
-Find out what are the top 5 categories with maximum number of videos uploaded.
+Find out what are the top 5 categories with the maximum number of videos uploaded.
+The following screenshot is both the query and the returned result. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%203.16.15%20PM.png)
 Problem Statement2:
 Find the top 10 rated videos on youtube.
+The following screenshot is both the query and the returned result. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%203.15.46%20PM.png)
 ## Data Set 
 https://umkc.app.box.com/s/69u5uxkf8v703cqco7tik453izhfg2gu 
