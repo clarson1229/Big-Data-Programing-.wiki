@@ -58,10 +58,10 @@ https://umkc.app.box.com/s/69u5uxkf8v703cqco7tik453izhfg2gu
 # Question 3 
 Create a Hive Table including Complex Data Types. Then Perform 10 intuitive questions in Dataset. 
 ## Approach
-
+Our approach was to first Create a Hive Table, Load the data in and then make intuitive queries on the data set. 
 ## Workflow 
 ## Table Creation
-The first thing to do is create a Hive Table. 
+The first thing to do is to create a Hive Table. 
 ### Creating the Hero Information table
 ```sql
 CREATE TABLE hero_information (
@@ -207,10 +207,11 @@ WHERE super_strength = TRUE;
 result
 ![query 10 image](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Question%203/assets/query10.png)
 ## Data Set 
-We used the super hero Data Set. 
+We used the superhero Data Set. 
 https://www.kaggle.com/claudiodavi/superhero-set/data 
 ## Evaluation 
+This platform provides an efficient system to query data to do analytics on very large data sets such as the one we used. This has many many use cases. 
 ## Conclusion 
-
+This system can handle queries on very large datasets and return results very fast because of it using MapReduce algorithm in its querying. 
 # References 
 http://stevekrenzel.com/finding-friends-with-mapreduce 
