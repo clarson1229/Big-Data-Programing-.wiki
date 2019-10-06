@@ -54,7 +54,7 @@ Problem Statement2:
 Find the top 10 rated videos on youtube.
 
 The following screenshot is both the query and the returned result. 
-![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%203.15.46%20PM.png)
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-06%20at%2012.16.45%20AM.png)
 ## Data Set 
 https://umkc.app.box.com/s/69u5uxkf8v703cqco7tik453izhfg2gu 
 ## Evaluation 
