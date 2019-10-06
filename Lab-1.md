@@ -48,10 +48,14 @@ We choose to use hive to query the data set to get the answers to the 2 problem 
 Problem Statement1: 
 Find out what are the top 5 categories with the maximum number of videos uploaded.
 
+For this problem, we employed a simple query ranking categories based on how many videos have been uploaded. Hive crunches the query using Map/Reduce and we obtain our results, ranked in descending order.
+
 The following screenshot is both the query and the returned result. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%203.16.15%20PM.png)
 Problem Statement2:
 Find the top 10 rated videos on youtube.
+
+For this problem, we investigated ways to find the top 10 YouTube videos. Sorting by the given average ranking will put videos with "5" at the top, however there exists a problem: if a video has just one "5" ranking, the average will be "5", whereas if a video with 1 million rankings averaging "4.99", it will not appear. This creates a problem, as the first video's "5" ranking is well within any margin of error. To solve this, we researched a Bayesian estimate, however many models of the Bayesian estimate require the formula to know the specific amount of each rating, which is not given in this dataset. In the end, we used a simple way to "float" the best videos to the top. We multiplied the average rating by the ratings given, where the average rating is greater than "4". This is to ensure a very popular, yet very controversial video does not end up in the list. The resulting query is shown below.
 
 The following screenshot is both the query and the returned result. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-06%20at%2012.16.45%20AM.png)
@@ -222,5 +226,6 @@ This platform provides an efficient system to query data to do analytics on very
 This system can handle queries on very large datasets and return results very fast because of it using MapReduce algorithm in its querying. 
 # References 
 http://stevekrenzel.com/finding-friends-with-mapreduce 
+https://stackoverflow.com/questions/1411199/what-is-a-better-way-to-sort-by-a-5-star-rating
 
 # Contributions 
