@@ -21,7 +21,7 @@ We first created a data set like the given example in the format of Friend 1 -> 
 ### Reducer Class 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%203.33.59%20PM.png)
 ### Main Class 
-https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%203.34.06%20PM.png
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%203.34.06%20PM.png)
 ## Data Set 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/Lab%201/Documentation%20/Screen%20Shot%202019-10-05%20at%202.58.20%20PM.png)
 ## Evaluation 
