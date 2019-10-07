@@ -10,7 +10,7 @@ Member 3: Connor Larson
 Class ID: 17
 ***
 Source Code: [Here](https://github.com/clarson1229/Big-Data-Programing-/tree/master/Lab%201/Source%20Code%20) 
-Video: LINK 
+Video: https://www.youtube.com/watch?v=iqUmebgeehM&feature=youtu.be 
 ***
 ## Introduction 
 This Lab deals with using Hadoop and implementing a Map Reduce Algorithm to find common facebook friends. Then to use Map Reduce to do some analytics on a youtube data set. The last part was to use hive to do queries on some data. 
