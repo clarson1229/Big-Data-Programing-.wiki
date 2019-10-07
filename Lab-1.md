@@ -71,7 +71,8 @@ Create a Hive Table including Complex Data Types. Then Perform 10 intuitive ques
 ## Approach
 Our approach was to first Create a Hive Table, Load the data in and then make intuitive queries on the data set. 
 ## Workflow 
-The first thing to do is to create a Hive Table. 
+The first thing to do is to create a Hive Table to perform the queries on. There was one peculiarity with the dataset that needed to be taken into account. Instead of null values being blank, null values were defined by a ‘-‘ character. To account for this, we used ‘serialization.null.format’ property within the TBLPROPERTIES method to tell it to treat all ‘-‘ characters as a null value. After that, the rest of creating the tables was straight-forward. Queries were performed ranging from simple to cross-table look-ups and every query uses at least one built-in method. One thing to note is places where an IF statement was used inside of the count function. This was done because the COUNT function counts ALL entries in a column that aren’t NULL, however, we needed a count of all entries, as well as a count of all entries that are TRUE. The IF statement treats all values that aren’t TRUE as NULL, which then only counts the TRUE value
+
 ### Creating the Hero Information table
 ```sql
 CREATE TABLE hero_information (
@@ -127,7 +128,6 @@ Load data local inpath '/home/cloudera/Desktop/super_hero_powers.csv' into table
 ```
 
 ## The Queries
-Then was to write the queries and get the result. 
 1. Average height of all super heroes with green eyes
 ```sql
 SELECT AVG(height), eye_color FROM hero_information GROUP BY eye_color HAVING eye_color = 'green';
