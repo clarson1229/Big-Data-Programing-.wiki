@@ -71,7 +71,6 @@ Create a Hive Table including Complex Data Types. Then Perform 10 intuitive ques
 ## Approach
 Our approach was to first Create a Hive Table, Load the data in and then make intuitive queries on the data set. 
 ## Workflow 
-## Table Creation
 The first thing to do is to create a Hive Table. 
 ### Creating the Hero Information table
 ```sql
@@ -128,6 +127,7 @@ Load data local inpath '/home/cloudera/Desktop/super_hero_powers.csv' into table
 ```
 
 ## The Queries
+Then was to write the queries and get the result. 
 1. Average height of all super heroes with green eyes
 ```sql
 SELECT AVG(height), eye_color FROM hero_information GROUP BY eye_color HAVING eye_color = 'green';
