@@ -229,3 +229,7 @@ http://stevekrenzel.com/finding-friends-with-mapreduce
 https://stackoverflow.com/questions/1411199/what-is-a-better-way-to-sort-by-a-5-star-rating
 
 # Contributions 
+We Wrote number 1 as a group. 
+Nathanael Goertzen did number 2 and made the Video. 
+Micheal Homer did question 3. 
+Connor Larson Wrote the wiki and compiled all files into one repo. 
