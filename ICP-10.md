@@ -14,25 +14,34 @@ Pyspark configured and set up.
 # Features: 
 DataFrames & SQL in Scala/Pyspark
 
-Source code[Here](https://github.com/clarson1229/Big-Data-Programing-)
+Source code[Here](https://github.com/clarson1229/Big-Data-Programing-/tree/master/ICP%2010)
 # Question 1 
+I imported the data set and in the process also created the data frame.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2010/Documentation/Screen%20Shot%202019-10-28%20at%207.24.41%20PM.png)
 # Question 2 
+Using the .write()
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2010/Documentation/Screen%20Shot%202019-10-28%20at%207.25.50%20PM.png)
 # Question 3 
+I did a .count on the original dataset to get a number. Then call the .dropDuplicates() and save that to a value. By comparing the two counts on the values if there are differnet then we have duplicates. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2010/Documentation/Screen%20Shot%202019-10-28%20at%207.25.57%20PM.png)
 # Question 4 
+For this one I first manually split the original dataset file in half. Then I create two dataframes and do a unionAll() on it. The .Count() allow me to know if the final .count of the unioned files.
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2010/Documentation/Screen%20Shot%202019-10-28%20at%207.26.07%20PM.png)
 # Question 5
+I call a .grouby() on the dataframe giving it a column. I had to add a .count becuase the .show() would not work without an aggregate function attached. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2010/Documentation/Screen%20Shot%202019-10-28%20at%207.26.14%20PM.png)
 # Question 6 
+These are my two queries on the data. The first returns a count of all the countries grouped by country. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2010/Documentation/Screen%20Shot%202019-10-28%20at%207.26.22%20PM.png)
+
+The second one gets the average age grouped by state. 
 ![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2010/Documentation/Screen%20Shot%202019-10-28%20at%207.26.28%20PM.png)
 # Question 7 
-https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2010/Documentation/Screen%20Shot%202019-10-28%20at%207.26.42%20PM.png
+By calling a .collect() and specifying it to give us the 13th element 
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2010/Documentation/Screen%20Shot%202019-10-28%20at%207.26.42%20PM.png)
 
 # Limitations: 
-The size of the file will determine if machine runs out of memory. 
+The size of the file will determine if the machine runs out of memory. 
 # References:
 https://jaceklaskowski.gitbooks.io/mastering-spark-sql/spark-sql-aggregate-functions.html
 # Contributions: 
