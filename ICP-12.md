@@ -16,5 +16,6 @@
 
 # References:
 https://docs.databricks.com/spark/latest/graph-analysis/graphframes/user-guide-python.html 
+https://graphframes.github.io/graphframes/docs/_site/user-guide.html
 # Contributions: 
 Worked With Micheal Homer and Nathanael Goertzen 
