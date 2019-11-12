@@ -1,17 +1,48 @@
 # This is my Wiki for ICP 12
 # Topic: 
+Graph Frames and GraphX
 
 # Task
+Configure Pyspark to use Graph Frames. Then implement basic commands on provided dataSet.
 
 # Configurations 
-
+Graph Frames Installed with Pyspark 
 # Features: 
+Graph Frames and GraphX, Pyspark 
+[Source Code](https://github.com/clarson1229/Big-Data-Programing-/tree/master/ICP%2012)
+[Input Data](https://github.com/clarson1229/Big-Data-Programing-/tree/master/ICP%2012/Input)
 
 # Question 1 
-# Input:  
+- Import the dataset as a CSV file and create data frames directly on import then create a graph out of the data frame created.
+- Remove duplicates
+- Name Columns
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2012/Documentation/Screen%20Shot%202019-11-11%20at%207.42.10%20PM.png)
+# Question 2 
+Concatenate chunks into list & convert to DataFrame
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2012/Documentation/Screen%20Shot%202019-11-11%20at%207.42.15%20PM.png)
+# Question 5
+Output DataFrame
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2012/Documentation/Screen%20Shot%202019-11-11%20at%207.42.23%20PM.png)
+[Output Data](https://github.com/clarson1229/Big-Data-Programing-/tree/master/ICP%2012/Output)
 
-# Output:
-
+# Question 6
+Create Vertices
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2012/Documentation/Screen%20Shot%202019-11-11%20at%207.42.41%20PM.png)
+# Question 7
+Show some Vertices 
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2012/Documentation/Screen%20Shot%202019-11-11%20at%207.42.58%20PM.png)
+# Question 8
+Show some Edges
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2012/Documentation/Screen%20Shot%202019-11-11%20at%207.43.38%20PM.png)
+# Question 9
+Show Vertex in-Degree
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2012/Documentation/Screen%20Shot%202019-11-11%20at%207.43.47%20PM.png)
+# Question 10
+Show Vertex out-Degree
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2012/Documentation/Screen%20Shot%202019-11-11%20at%207.43.52%20PM.png)
+# Question 11
+Apply the motif Findings.
+![](https://github.com/clarson1229/Big-Data-Programing-/blob/master/ICP%2012/Documentation/Screen%20Shot%202019-11-11%20at%207.44.02%20PM.png)
 # Limitations: 
 
 # References:
